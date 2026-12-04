@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis pedidos | AETHER Studio</title>
+
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/marca.css">
+</head>
+
+<body>
+
+  <header class="sticky-top border-bottom border-secondary">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold text-info" href="index.html">
+          <i class="bi bi-cpu-fill me-2"></i>AETHER Studio
+        </a>
+
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false"
+          aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto gap-2">
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="catalogo.html">Catálogo</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+
+            <li class="nav-item">
+  <a class="nav-link active" href="pedidos.html"
+    aria-current="page">
+    <i class="bi bi-receipt me-1"></i>Mis pedidos
+  </a>
+</li>
+
+            <li class="nav-item">
+  <a class="btn btn-outline-info position-relative" href="carrito.html">
+    <i class="bi bi-cart3 me-1"></i>Carrito
+    <span id="contador" class="badge bg-info text-dark ms-1">0</span>
+  </a>
+</li>
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+
+    <h1 class="h2 fw-bold text-white mb-3">
+      <i class="bi bi-receipt text-info me-2"></i>
+      Historial de pedidos
+    </h1>
+
+    <p class="text-secondary mb-4">
+      Consulta los detalles de tus compras realizadas.
+    </p>
+    <div class="d-flex justify-content-end mb-4">
+  <button type="button" id="btn-eliminar-historial"
+    class="btn btn-danger">
+    <i class="bi bi-trash me-2"></i>
+    Eliminar historial
+  </button>
+</div>
+
+    <div id="lista-pedidos" aria-live="polite"></div>
+
+    <a href="catalogo.html" class="btn btn-info mt-4">
+      <i class="bi bi-arrow-left me-2"></i>
+      Continuar comprando
+    </a>
+
+  </main>
+
+  <footer class="bg-dark border-top border-secondary py-4 mt-5">
+    <div class="container text-center text-secondary">
+      <p class="mb-0">
+        &copy; 2026 AETHER Studio — Precisión en el hardware,
+        precisión en el código.
+      </p>
+    </div>
+  </footer>
+
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/pedidos.js"></script>
+
+</body>
+</html>

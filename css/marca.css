@@ -1,0 +1,48 @@
+/* Personalización de Bootstrap - AETHER Studio */
+
+:root {
+  --bs-primary: var(--color-primario);
+  --bs-primary-rgb: 6, 182, 212;
+
+  --bs-info: var(--color-primario);
+  --bs-info-rgb: 6, 182, 212;
+
+  --bs-body-bg: var(--color-fondo);
+  --bs-body-color: var(--color-texto);
+  --bs-border-color: var(--color-borde);
+  --bs-secondary-color: var(--color-texto-mutado);
+}
+
+.btn-primary,
+.btn-info {
+  --bs-btn-bg: var(--color-primario);
+  --bs-btn-color: var(--color-fondo);
+  --bs-btn-border-color: var(--color-primario);
+  --bs-btn-hover-color: var(--color-fondo);
+  --bs-btn-hover-bg: var(--color-primario-hover);
+  --bs-btn-hover-border-color: var(--color-primario-hover);
+}
+
+.btn-outline-info {
+  --bs-btn-color: var(--color-primario);
+  --bs-btn-border-color: var(--color-primario);
+  --bs-btn-hover-color: var(--color-fondo);
+  --bs-btn-hover-bg: var(--color-primario);
+  --bs-btn-hover-border-color: var(--color-primario);
+}
+
+.card {
+  --bs-card-bg: var(--color-superficie);
+  --bs-card-border-color: var(--color-borde);
+  --bs-card-border-radius: var(--radio-borde);
+}
+
+/* Accesibilidad: navegación mediante teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primario) !important;
+  outline-offset: 4px;
+}
